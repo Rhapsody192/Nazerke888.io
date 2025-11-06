@@ -1,0 +1,96 @@
+:root {
+  --bg1: #070707;
+  --panel-bg: #0f0f10;
+  --accent: #e50914;
+  --muted: #bfc3c8;
+  --text: #e6e7e8;
+  --max-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg1);
+  color: var(--text);
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 70px;
+  background-color: #000;
+  border-bottom: 2px solid #a50000;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  background-color: #e50914;
+  color: white;
+  padding: 0 8px;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #e50914;
+  text-shadow: 0 0 8px #e50914;
+}
+
+
+.logo-marvel-full {
+  display: inline-block;
+  background-color: #e50914; 
+  color: #fff;
+  font-family: 'Bebas Neue', 'Impact', 'Arial Black', sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  font-weight: 900;
+  padding: 6px 16px;
+  text-transform: uppercase;
+  border-radius: 3px;
+  line-height: 1;
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo-marvel-full span {
+  margin-left: 2px;
+}
+
+.logo-marvel-full:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(229, 9, 20, 0.7);
+}
+
+footer {
+  text-align: center;
+  padding: 25px 0;
+  border-top: 1px solid #a50000;
+  font-size: 14px;
+  color: #aaa;
+}
